@@ -1,5 +1,7 @@
 # CappyFeedbackBank – bank komentarzy i ocen opisowych
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyFeedbackBank na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyfeedbackbank/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyFeedbackBank/**
 
 Narzędzie dla nauczyciela. Budujesz komentarz z gotowych fraz, a imię i końcówki same dopasowują się do ucznia lub uczennicy.
