@@ -1,4 +1,4 @@
-/* KapiFeedbackBank – gotowe paczki fraz i obszary oceny opisowej. Wiersz: skrót | kategoria (p pochwała, w wskazówka, z zachęta, i informacja) | tekst */
+/* CappyFeedbackBank – gotowe paczki fraz i obszary oceny opisowej. Wiersz: skrót | kategoria (p pochwała, w wskazówka, z zachęta, i informacja) | tekst */
 (function (g) {
   'use strict';
   const K = { p: 'pochwala', w: 'wskazowka', z: 'zacheta', i: 'informacja' }, P = {

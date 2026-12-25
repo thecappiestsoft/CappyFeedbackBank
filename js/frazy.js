@@ -1,4 +1,4 @@
-/* KapiFeedbackBank – podstawianie imion i form, podpowiedzi, ton komentarza. Bez ekranu, działa też w Node. */
+/* CappyFeedbackBank – podstawianie imion i form, podpowiedzi, ton komentarza. Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const B = {}, IM = typeof module !== 'undefined' && module.exports ? require('./imiona.js') : g.IMIONA;
